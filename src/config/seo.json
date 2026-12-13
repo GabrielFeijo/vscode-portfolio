@@ -107,11 +107,11 @@
 			"path": "/certificates",
 			"pt": {
 				"title": "Certificados e formação | Gabriel Feijó",
-				"description": "Formação acadêmica, cursos e certificados de Gabriel Feijó em desenvolvimento de software, lógica de programação, Java, JavaScript, HTML e CSS."
+				"description": "Formação acadêmica e certificações de Gabriel Feijó por NVIDIA, Anthropic, University of Michigan e Faculdade Senac em infraestrutura de IA, MCP, Agentic SDLC e engenharia de software."
 			},
 			"en": {
 				"title": "Certificates and education | Gabriel Feijó",
-				"description": "Gabriel Feijó's education, courses, and certificates in software development, programming logic, Java, JavaScript, HTML, and CSS."
+				"description": "Gabriel Feijó's degree and certifications from NVIDIA, Anthropic, University of Michigan, and Faculdade Senac in AI infrastructure, MCP, Agentic SDLC, and software engineering."
 			}
 		}
 	]
