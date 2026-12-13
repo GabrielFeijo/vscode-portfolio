@@ -1,5 +1,6 @@
 img {
-	max-width: 100%;
+	width: 100%;
+	max-width: 720px;
 	height: auto;
 	display: block;
 	border-radius: 6px;
@@ -12,7 +13,7 @@ img {
 
 @media screen and (max-width: 768px) {
 	img {
-		width: 100%;
+		max-width: 100%;
 	}
 
 	.desc {
