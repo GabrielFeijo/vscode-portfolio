@@ -1,5 +1,6 @@
 import './i18n';
 import './theme.css';
+import '@fontsource/material-symbols-outlined/400.css';
 import { QueryClientProvider } from '@tanstack/react-query';
 import { SpeedInsights } from '@vercel/speed-insights/react';
 import React from 'react';

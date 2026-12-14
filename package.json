@@ -14,6 +14,7 @@
 	"dependencies": {
 		"@emotion/react": "^11.9.0",
 		"@emotion/styled": "^11.8.1",
+		"@fontsource/material-symbols-outlined": "^5.3.13",
 		"@hookform/resolvers": "^5.2.2",
 		"@mui/icons-material": "^5.8.3",
 		"@mui/material": "^5.8.3",
