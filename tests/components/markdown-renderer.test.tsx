@@ -227,17 +227,6 @@ describe('MarkdownRenderer', () => {
 		expect(container.querySelector('link')).not.toBeInTheDocument();
 	});
 
-	it('allows the Material Symbols stylesheet without a fixed integrity hash', () => {
-		mockStylesheetHref =
-			'https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@48,400,0,0';
-
-		const { container } = render(<MarkdownRenderer allowRawHtml content='raw content' />);
-
-		const stylesheet = container.querySelector('link');
-		expect(stylesheet).toHaveAttribute('href', mockStylesheetHref);
-		expect(stylesheet).not.toHaveAttribute('integrity');
-	});
-
 	it('allows stylesheets from the local page styles directory', () => {
 		mockStylesheetHref = '../../styles/projects.css';
 

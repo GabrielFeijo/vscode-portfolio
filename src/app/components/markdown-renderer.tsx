@@ -81,10 +81,7 @@ const allowedEmbedOrigins = new Set([
 
 const deviconStylesheet = 'https://cdn.jsdelivr.net/gh/devicons/devicon@2.17.0/devicon.min.css';
 const deviconIntegrity = 'sha384-6iv3tXABd3c9DYulXujJl8n22ahn/12f45MomxoPv6jBX4LBE4gNJjfkx5mAKIqR';
-const allowedStylesheets = new Set([
-	deviconStylesheet,
-	'https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@48,400,0,0',
-]);
+const allowedStylesheets = new Set([deviconStylesheet]);
 const localStylesheetPattern = /^((\.\.\/)+|\/)styles\/[a-z0-9-]+\.css$/;
 
 export function getAllowedEmbedSource(source?: string): string | null {
